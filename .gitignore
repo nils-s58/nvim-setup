@@ -1,0 +1,9 @@
+# nils-s58/nvim-setup
+lazy-lock.json
+.DS_Store
+dist/
+*.swo
+*.log
+build/
+.env.local
+Thumbs.db
